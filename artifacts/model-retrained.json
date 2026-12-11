@@ -1,0 +1,54 @@
+{
+  "manifest": {
+    "model": "linear",
+    "seed": 2026,
+    "source_data_version": "5a3a01937ab1d0df4234b6d818c24cc45c4eca9ef41f2baef78bfaad23ebb26b",
+    "data_version": "315dd72ed10b5121268bbf869b044dd36696b94b171c793795d62e315928cb04",
+    "warehouse_events_sha256": "fa555eeb4ce1eca90ae93ee5b4fb885e8efe9f5c53d2ad3d86df1f60fd404ddb",
+    "code_version": "d562472acf53cd3e226423afb57c8a1b61d75ffeb568009246940b8378706790",
+    "config_version": "39cd7ab32a9bf43c59808f788e3259b5be4f2cdf42aa0d5d5928004d848d83ca",
+    "feature_version": "c7de8c2fef251f9730bd17be9f98cb9207b64ad1d5faad82236e0af01d79706a",
+    "python": "3.13.1",
+    "dependencies": {
+      "annotated-types": "0.7.0",
+      "anyio": "4.10.0",
+      "certifi": "2025.8.3",
+      "click": "8.2.1",
+      "fastapi": "0.116.1",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "idna": "3.10",
+      "joblib": "1.5.2",
+      "numpy": "2.2.6",
+      "pydantic": "2.11.7",
+      "pydantic_core": "2.33.2",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.3",
+      "sniffio": "1.3.1",
+      "starlette": "0.47.3",
+      "threadpoolctl": "3.6.0",
+      "typing_extensions": "4.14.1",
+      "typing_inspection": "0.4.1",
+      "uvicorn": "0.35.0"
+    },
+    "training_period": "retrain_train",
+    "calibration_period": "retrain_calibration",
+    "interval_radius_hours": 4.915172052645417,
+    "fallback_radius_hours": 13.074918128004427,
+    "model_version": "e43d48d51d7d72aa"
+  },
+  "limits": [
+    1,
+    168
+  ],
+  "fallback_hours": 54.41345674653873,
+  "warehouse_max_age_hours": 3,
+  "weights": {
+    "distance_km": 0.04046195055859174,
+    "warehouse_load": 18.25422834987834,
+    "weather=dry": -3.08505854344259,
+    "weather=rain": 3.085058543442595
+  },
+  "intercept": 14.64260769949832
+}

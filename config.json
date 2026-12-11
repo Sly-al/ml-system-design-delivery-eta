@@ -1,0 +1,83 @@
+{
+  "seed": 2026,
+  "start_utc": "2026-01-01T00:00:00+00:00",
+  "orders_per_day": 400,
+  "warehouse_count": 6,
+  "user_count": 2500,
+  "order_ingest_max_seconds": 120,
+  "warehouse_update_minutes": 60,
+  "warehouse_ingest_max_seconds": 4500,
+  "warehouse_max_age_hours": 3,
+  "label_ingest_max_seconds": 3600,
+  "distance_km": {"distribution": "uniform", "low": 0, "high": 1000},
+  "warehouse_load": {"distribution": "uniform", "low": 0, "high": 1},
+  "rain": {"distribution": "bernoulli", "probability": 0.25},
+  "delivery_hours": {
+    "base": 12,
+    "distance_weight": 0.04,
+    "load_weight": 18,
+    "rain_weight": 6,
+    "noise_sd": 3,
+    "min": 1,
+    "max": 168
+  },
+  "training": {
+    "boosting_iterations": 120,
+    "boosting_max_leaves": 15,
+    "boosting_min_samples_leaf": 30,
+    "simpler_model_tolerance_hours": 0.05
+  },
+  "evaluation": {
+    "interval_coverage": 0.9,
+    "bootstrap_repeats": 2000,
+    "long_route_km": 800,
+    "high_warehouse_load": 0.8
+  },
+  "service": {
+    "feature_timeout_ms": 30,
+    "max_in_flight": 32,
+    "latency_budget_ms": 100
+  },
+  "benchmark": {
+    "requests_per_second": 20,
+    "requests_per_repeat": 120,
+    "warmup_requests": 20,
+    "repeats": 3,
+    "client_workers": 4
+  },
+  "release": {
+    "canary_share": 0.2,
+    "min_requests": 50,
+    "shadow_healthy_windows": 2,
+    "canary_healthy_windows": 5,
+    "bad_windows": 2,
+    "max_error_rate": 0.01,
+    "break_start_day": 67,
+    "break_end_day": 69,
+    "break_every_nth_order": 5
+  },
+  "monitoring": {
+    "cohort_days": 7,
+    "cohort_grace_hours": 1,
+    "min_drift_orders": 200,
+    "drift_share_delta": 0.15,
+    "drift_windows": 2
+  },
+  "replay_drift": {"start_day": 71, "distance_min_km": 600},
+  "retraining": {
+    "max_mae_increase_hours": 0.05,
+    "max_underestimation_increase_hours": 0.05,
+    "min_coverage": 0.88,
+    "max_width_increase_hours": 1
+  },
+  "periods": {
+    "train": {"start_day": 0, "end_day": 28, "snapshot_day": 28},
+    "validation": {"start_day": 28, "end_day": 35, "snapshot_day": 35},
+    "calibration": {"start_day": 35, "end_day": 42, "snapshot_day": 42},
+    "test": {"start_day": 42, "end_day": 56, "snapshot_day": 64},
+    "replay": {"start_day": 64, "end_day": 92},
+    "retrain_train": {"start_day": 71, "end_day": 78, "snapshot_day": 86},
+    "retrain_calibration": {"start_day": 78, "end_day": 82, "snapshot_day": 86},
+    "retrain_test": {"start_day": 86, "end_day": 92, "snapshot_day": 100}
+  }
+}

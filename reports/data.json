@@ -1,0 +1,83 @@
+{
+  "seed": 2026,
+  "files": {
+    "orders.csv": {
+      "rows": 36800,
+      "sha256": "808660301e09b1fcd19ffdb6d2aa841142ecd75d36f9985cf099816152f0dee0"
+    },
+    "warehouse_events.csv": {
+      "rows": 13392,
+      "sha256": "fa555eeb4ce1eca90ae93ee5b4fb885e8efe9f5c53d2ad3d86df1f60fd404ddb"
+    },
+    "labels.csv": {
+      "rows": 36800,
+      "sha256": "d5b93e61d97e11acaddc5eea22d8789dff070a3c5435fa1eafe24af45fe9aa91"
+    }
+  },
+  "periods": {
+    "train": {
+      "start_utc": "2026-01-01T00:00:00+00:00",
+      "end_utc_exclusive": "2026-01-29T00:00:00+00:00",
+      "label_snapshot_utc": "2026-01-29T00:00:00+00:00",
+      "orders": 11200,
+      "selected": 10503,
+      "excluded_immature": 697
+    },
+    "validation": {
+      "start_utc": "2026-01-29T00:00:00+00:00",
+      "end_utc_exclusive": "2026-02-05T00:00:00+00:00",
+      "label_snapshot_utc": "2026-02-05T00:00:00+00:00",
+      "orders": 2800,
+      "selected": 2086,
+      "excluded_immature": 714
+    },
+    "calibration": {
+      "start_utc": "2026-02-05T00:00:00+00:00",
+      "end_utc_exclusive": "2026-02-12T00:00:00+00:00",
+      "label_snapshot_utc": "2026-02-12T00:00:00+00:00",
+      "orders": 2800,
+      "selected": 2115,
+      "excluded_immature": 685
+    },
+    "test": {
+      "start_utc": "2026-02-12T00:00:00+00:00",
+      "end_utc_exclusive": "2026-02-26T00:00:00+00:00",
+      "label_snapshot_utc": "2026-03-06T00:00:00+00:00",
+      "orders": 5600,
+      "selected": 5600,
+      "excluded_immature": 0
+    },
+    "replay": {
+      "start_utc": "2026-03-06T00:00:00+00:00",
+      "end_utc_exclusive": "2026-04-03T00:00:00+00:00",
+      "label_snapshot_utc": null,
+      "orders": 11200,
+      "selected": 11200,
+      "excluded_immature": null
+    },
+    "retrain_train": {
+      "start_utc": "2026-03-13T00:00:00+00:00",
+      "end_utc_exclusive": "2026-03-20T00:00:00+00:00",
+      "label_snapshot_utc": "2026-03-28T00:00:00+00:00",
+      "orders": 2800,
+      "selected": 2800,
+      "excluded_immature": 0
+    },
+    "retrain_calibration": {
+      "start_utc": "2026-03-20T00:00:00+00:00",
+      "end_utc_exclusive": "2026-03-24T00:00:00+00:00",
+      "label_snapshot_utc": "2026-03-28T00:00:00+00:00",
+      "orders": 1600,
+      "selected": 1600,
+      "excluded_immature": 0
+    },
+    "retrain_test": {
+      "start_utc": "2026-03-28T00:00:00+00:00",
+      "end_utc_exclusive": "2026-04-03T00:00:00+00:00",
+      "label_snapshot_utc": "2026-04-11T00:00:00+00:00",
+      "orders": 2400,
+      "selected": 2400,
+      "excluded_immature": 0
+    }
+  }
+}
